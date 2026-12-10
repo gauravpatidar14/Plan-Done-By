@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Plan Done By</string>
+    <string name="navigation_drawer_open">Drawer Open</string>
+    <string name="navigation_drawer_close">Drawer Close</string>
+    <string name="hello_world">Hello, Material You!</string>
+    <string name="fab_description">Add</string>
+    <string name="fab_clicked">FAB clicked</string>
+</resources>
