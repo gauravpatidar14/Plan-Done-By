@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:fitsSystemWindows="true"
+    android:paddingLeft="8dp"
+    android:paddingRight="8dp"
+    android:background="#bcddcc"
+    android:gravity="start|center_vertical">
+
+    <ImageView
+        android:id="@+id/nav_sub_header_events_icon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_marginRight="12dp"
+        android:contentDescription="Profile Picture"
+        android:src="@drawable/ic_android_head" />
+
+    <TextView
+        android:id="@+id/nav_sub_header_events_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:text="Upcoming Events" />
+</LinearLayout>

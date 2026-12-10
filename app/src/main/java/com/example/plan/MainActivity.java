@@ -2,6 +2,7 @@ package com.example.plan;
 
 import android.os.Bundle;
 import android.view.Menu;
+import android.view.MenuItem;
 import android.view.SubMenu;
 import android.view.View;
 import androidx.activity.EdgeToEdge;
@@ -30,14 +31,14 @@ public class MainActivity extends AppCompatActivity {
     setContentView(R.layout.activity_main);
     ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
       Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-      v.setPadding(bars.left, 0, bars.right, bars.bottom); // the action bar takes the top
+      v.setPadding(bars.left, bars.top, bars.right, bars.bottom); // the action bar takes the top
       return insets;
     });
     drawerLayout = findViewById(R.id.drawer_layout);
     navigationView = findViewById(R.id.nav_view);
     toolbar = findViewById(R.id.toolbar);
     setSupportActionBar(toolbar);
-    ActionBarDrawerToggle toggle = new ActionBarDrawerToggle(this, drawerLayout, toolbar, // Passing the toolbar here is required for the icon to appear
+    ActionBarDrawerToggle toggle = new ActionBarDrawerToggle(this, drawerLayout, toolbar,
         R.string.navigation_drawer_open, R.string.navigation_drawer_close);
     drawerLayout.addDrawerListener(toggle);
     toggle.syncState();
@@ -54,11 +55,14 @@ public class MainActivity extends AppCompatActivity {
   public void addDynamicSubMenu() {
     final int DYNAMIC_GROUP_ID = 100;
     Menu menu = navigationView.getMenu();
-    SubMenu subMenu = menu.addSubMenu(DYNAMIC_GROUP_ID, Menu.NONE, Menu.NONE, "Categories");
-    List<String> categories = Arrays.asList("Dec 10 ✓", "Dec 11 ×", "Dec 12 ×","Dec 13 ×","Dec 14 ×","Dec 15 ×","Dec 16 ×");
-    for (int i = 0; i < categories.size(); i++) {
-      String title = categories.get(i);
+    SubMenu subMenu = menu.addSubMenu(DYNAMIC_GROUP_ID, Menu.NONE, Menu.NONE, "Upcoming Events");
+
+    List<String> events = Arrays.asList("Dec 10 ✓", "Dec 11 ×", "Dec 12 ×", "Dec 13 ×", "Dec 14 ×",
+        "Dec 15 ×", "Dec 16 ×");
+    for (int i = 0; i < events.size(); i++) {
+      String title = events.get(i);
       int itemId = 100 + i;
+
       subMenu.add(DYNAMIC_GROUP_ID, itemId, i, title).setIcon(R.drawable.ic_android_head);
     }
   }
