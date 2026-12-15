@@ -2,5 +2,6 @@
 <resources>
     <color name="primary">#F7F2F9</color>
     <color name="on_primary">#FFFFFFFF</color>
+    <color name="color_currency_main">#e34f27</color>
     <color name="ic_launcher_background">#3DDC84</color>
 </resources>

@@ -4,6 +4,5 @@
     tools:ignore="HardcodedText">
     <item
         android:id="@+id/nav_settings"
-        android:title="Settings" 
-       android:icon="@drawable/ic_settings"/>    
+        android:title="Dec 10,2026,Thu • Aug 26,2048,Wed" />    
 </menu>
